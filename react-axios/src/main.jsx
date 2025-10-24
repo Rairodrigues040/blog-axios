@@ -5,6 +5,10 @@ import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import App from "./App.jsx";
 import Home from "./router/Home.jsx";
 import NewPost from "./router/NewPost.jsx";
+import Post from "./router/Post.jsx";
+import Admin from "./router/Admin.jsx";
+import EditPost from "./router/EditPost.jsx";
+
 import "./index.css";
 
 const router = createBrowserRouter([
@@ -13,6 +17,9 @@ const router = createBrowserRouter([
     children: [
       { path: "/", element: <Home /> },
       { path: "/new", element: <NewPost /> },
+      { path: "/posts/:id", element: <Post /> },
+      { path: "/admin", element: <Admin /> },
+      { path: "/posts/edit/:id", element: <EditPost /> }
     ],
   },
 ]);
